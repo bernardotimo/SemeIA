@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run typecheck)",
+      "Bash(npx vite build)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}

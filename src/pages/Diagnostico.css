@@ -1,0 +1,106 @@
+.diagnostico {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.diag-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.back-btn {
+  background: transparent;
+  color: var(--color-green);
+  padding: 8px;
+  min-height: 44px;
+  min-width: 44px;
+  font-size: 1.2rem;
+  width: auto;
+  border-radius: 8px;
+}
+
+.diag-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 0;
+  color: var(--color-text);
+}
+
+.diag-body {
+  flex: 1;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.diag-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.section-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.option-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px 8px;
+  min-height: 72px;
+  background: var(--color-bg);
+  color: var(--color-text);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius);
+  width: 100%;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.option-btn:hover {
+  border-color: var(--color-green-light);
+}
+
+.option-btn--selected {
+  background: #e8f5e9;
+  border-color: var(--color-green);
+  color: var(--color-green);
+}
+
+.option-emoji {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.option-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-align: center;
+  line-height: 1.2;
+}
+
+.diag-footer {
+  padding-top: 8px;
+  padding-bottom: 16px;
+}

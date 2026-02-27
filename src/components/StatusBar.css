@@ -1,0 +1,35 @@
+.status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 4px 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  transition: background 0.3s, color 0.3s;
+}
+
+.status-bar--online {
+  background: #e8f5e9;
+  color: var(--color-green);
+}
+
+.status-bar--offline {
+  background: #f5f5f5;
+  color: #757575;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.status-bar--online .status-dot {
+  background: var(--color-green);
+}
+
+.status-bar--offline .status-dot {
+  background: #9e9e9e;
+}
